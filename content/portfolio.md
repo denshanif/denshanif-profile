@@ -7,7 +7,7 @@ hidemeta: true
 showToc: false
 ---
 
-Berikut beberapa website dan aplikasi yang saya kerjakan. Jika ada yang mirip dengan kebutuhan Anda, kita bisa membahasnya [lewat WhatsApp](https://wa.me/62895342899995?text=Halo%20Hanif%2C%20saya%20ingin%20membahas%20pembuatan%20website.).
+Berikut beberapa website dan aplikasi yang pernah saya bangun. Jika ada yang mendekati kebutuhan usaha atau tim Anda, kita bisa bahas penyesuaiannya [lewat WhatsApp](https://wa.me/62895342899995?text=Halo%20Hanif%2C%20saya%20ingin%20membahas%20pembuatan%20website.).
 
 ## Aplikasi terbaru
 
@@ -86,4 +86,4 @@ Saya mengembangkan API pencarian berdasarkan lokasi pengguna dan pengelolaan dat
 
 ## Bahas proyek Anda
 
-Kirim gambaran website yang ingin dibuat, fitur yang dibutuhkan, dan kapan Anda ingin menggunakannya. Kita bisa lanjut membahas pengerjaannya [lewat WhatsApp](https://wa.me/62895342899995?text=Halo%20Hanif%2C%20saya%20ingin%20membahas%20pembuatan%20website.).
+Kirim gambaran website yang ingin dibuat, fitur utama yang dibutuhkan, dan target waktu pakainya. Kita bisa lanjut membahas estimasi biaya dan pengerjaannya [lewat WhatsApp](https://wa.me/62895342899995?text=Halo%20Hanif%2C%20saya%20ingin%20membahas%20pembuatan%20website.).
