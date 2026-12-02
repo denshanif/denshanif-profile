@@ -47,7 +47,7 @@ CodeIgniter 4 · MySQL · Bootstrap 5
 
 Website untuk memperkenalkan layanan penyewaan villa di Yogyakarta. Saya membuat landing page dan halaman admin agar konten website bisa dikelola melalui CMS.
 
-![Halaman utama website Villa di Jogja](/villajogja-1.jpeg)
+![Halaman utama website Villa di Jogja](/villajogja-1.webp)
 ![Halaman admin Villa di Jogja](/villajogja-2.jpeg)
 
 ### Purchase Order System
@@ -56,7 +56,7 @@ Laravel · MySQL · Bootstrap 5
 
 Aplikasi web untuk mengelola pesanan pembelian atau purchase order. Saya mengembangkan aplikasi ini menggunakan Laravel dan MySQL.
 
-![Tampilan aplikasi purchase order](/purchase-1.png)
+![Tampilan aplikasi purchase order](/purchase-1.webp)
 ![Halaman pengelolaan purchase order](/purchase-2.png)
 ![Detail purchase order](/purchase-3.png)
 
@@ -68,7 +68,7 @@ Laravel 10 · Fortify · Laravel UI · MySQL · Bootstrap 5
 
 Medshop adalah toko online alat kesehatan. Saya membuat katalog produk, keranjang belanja, dan checkout, beserta halaman admin untuk mengelola produk, pesanan, dan pengguna.
 
-![Katalog produk Medshop](/medshop-1.png)
+![Katalog produk Medshop](/medshop-1.webp)
 ![Halaman toko Medshop](/medshop-3.png)
 ![Halaman admin Medshop](/medshop-2.png)
 
