@@ -21,6 +21,8 @@ Saya mengembangkan pengelolaan data akademik dan pemetaan capaian, serta menghub
 
 Aplikasi ini juga mencakup bank soal, paket asesmen, riwayat keputusan, dan laporan akademik. Hasil AI menjadi bahan pemeriksaan; keputusan akademik tetap ditentukan dosen.
 
+![Tampilan aplikasi OBE-AI](/obe-ai-1.png)
+
 [Kunjungi OBE-AI](https://obe-ai.my.id/)
 
 ### Kerjaku
@@ -32,6 +34,8 @@ Kerjaku adalah aplikasi laporan kerja harian yang dirancang untuk dipakai lewat 
 Saya mengembangkan tampilan React dan API Hono, dengan penyimpanan data di Cloudflare D1. Aplikasi berjalan di Cloudflare Workers.
 
 Riwayat laporan tersedia dalam bentuk daftar dan kalender. Ada pengingat, statistik, dan ekspor data. Pengguna bisa masuk dengan email dan kata sandi atau passkey, serta memasang aplikasi ke layar utama melalui fitur PWA.
+
+![Tampilan aplikasi Kerjaku](/kerjaku-1.png)
 
 [Kunjungi Kerjaku](https://kerjaku.denshanif.my.id/)
 
